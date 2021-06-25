@@ -33,8 +33,8 @@
 -----------------------------------------------------------------
 
 <h3>Copy EMVORADO CODE to your root directory</h3>
-<br>cp -rf /daten/daten04/pshrestha/shared-data/emvorado-offline .
-<p id="p1">IMPORTANT ** you are not to share this code to anyone </p>
+<br>cp -rf /../../../shared-data/emvorado-offline .
+<p id="p1">IMPORTANT ** NEED PERMISSION FROM DWD TO ACCESS THE SOURCE CODE ** </p>
 
 -----------------------------------------------------------------
 <h3>Compile the code</h3>
@@ -73,6 +73,7 @@ run_emovorad_pol_cluma2.sh variables.
 <p id="p1"> The first run might take 3.5 hours just to generate the lookup table.
 Once, this run is complete, change do_lut='false' in job_submission.ksh and re-run.
 This will be now much faster run. </p>
+<br>./job_submission.ksh
 -----------------------------------------------------------------
 <p id="p1">Enter the run directory</p>
 <br>cd BoxPol*
@@ -94,7 +95,6 @@ YUTIMING is generated when the model run is complete.
 <p id="p1">Check the FO output</p>
 <br>cd ../../emvo_output
 <br>ls
-
 -----------------------------------------------------------------
 </body>
 </html>
